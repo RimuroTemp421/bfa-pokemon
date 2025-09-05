@@ -1,0 +1,6 @@
+<div class="pokemon-grid">
+  <div *ngFor="let p of pokemons" class="pokemon-card">
+    <img [src]="getImageUrl(p.url)" [alt]="p.name" />
+    <h4>{{ p.name | titlecase }}</h4>
+  </div>
+</div>

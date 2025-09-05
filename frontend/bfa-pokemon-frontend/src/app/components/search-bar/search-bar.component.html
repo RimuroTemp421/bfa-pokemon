@@ -1,0 +1,11 @@
+<input 
+  type="text" 
+  [formControl]="control" 
+  placeholder="Buscar Pokémon..."
+  (keyup.enter)="onEnter()" />
+
+<ul *ngIf="suggestions.length" class="suggestions-list">
+  <li *ngFor="let s of suggestions" (click)="onSelect(s.name)">
+    {{ s.name }}
+  </li>
+</ul>

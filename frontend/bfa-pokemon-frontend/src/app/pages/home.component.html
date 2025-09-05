@@ -1,0 +1,14 @@
+<div class="container">
+  <h2>Pokédex</h2>
+
+  <app-search-bar (search)="onSearch($event)"></app-search-bar>
+
+  <app-pokemon-list [pokemons]="pokemons"></app-pokemon-list>
+
+  <div *ngIf="pokemons.length" class="results">
+    <h3>Resultados:</h3>
+    <ul>
+      <li *ngFor="let p of pokemons">{{ p.name }}</li>
+    </ul>
+  </div>
+</div>
